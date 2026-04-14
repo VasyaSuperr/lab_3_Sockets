@@ -1,0 +1,5 @@
+﻿  client.cpp
+D:\University\X_semester\Програмування_комп’ютерних_мереж\lab_3\client\client.cpp(42,63): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\University\X_semester\Програмування_комп’ютерних_мереж\lab_3\client\client.cpp(51,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\University\X_semester\Програмування_комп’ютерних_мереж\lab_3\client\client.cpp(55,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  client.vcxproj -> D:\University\X_semester\Програмування_комп’ютерних_мереж\lab_3\client\x64\Debug\client.exe
